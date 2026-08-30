@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Student Assistance",
+    "slug": "student-assist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.studentassist" },
+    "android": { "package": "com.example.studentassist" },
+    "extra": {
+      "apiUrl": "http://10.0.2.2:8000"
+    },
+    "plugins": ["expo-secure-store"]
+  }
+}

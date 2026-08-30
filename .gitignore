@@ -1,0 +1,13 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+db.sqlite3
+private_media/
+staticfiles/
+node_modules/
+.next/
+.expo/
+dist/
+*.log
+.DS_Store
